@@ -834,4 +834,17 @@ document.querySelectorAll('[data-mock]').forEach(w=>{
   ph.appendChild(t.content.cloneNode(true)); w.appendChild(ph);
 });
 </script>
-</body></html>
+<script>
+// responsive scaling: fit 1280px-wide stage to viewport width
+(function(){
+  var html=document.documentElement, stage=document.getElementById('stage');
+  if(!stage) return;
+  function fit(){
+    if(document.body.classList.contains('present')) { stage.style.zoom=''; return; }
+    var w=html.clientWidth;
+    var s=Math.min(1, (w-20)/1280);
+    stage.style.zoom=s;
+  }
+  fit(); window.addEventListener('resize', fit);
+})();
+</script>\n</body></html>
