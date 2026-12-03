@@ -1,12 +1,8 @@
-# 프리미엄패키지 소개서
+# 소개서 (슬라이드)
 
 네이버페이 프리미엄패키지 소개서를 웹에서 그대로 볼 수 있는 형태로 제공합니다.
 
-**[전체 소개서 한 번에 보기 (슬라이드 모드 지원)](https://zeungho.github.io/gitbook/slides/full.html?v=2)**
-
-## 표지 · 목차
-
-{% embed url="https://zeungho.github.io/gitbook/slides/cover.html?v=2" %}
+[**전체 소개서 한 번에 보기 (슬라이드 모드 지원)**](https://zeungho.github.io/gitbook/slides/full.html?v=2)
 
 ## 01. 서비스 소개
 
