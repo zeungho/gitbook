@@ -1,25 +1,11 @@
-# 소개서 (슬라이드)
+# 프리미엄패키지 소개서
 
-네이버페이 프리미엄패키지 소개서를 웹에서 그대로 볼 수 있는 형태로 제공합니다.
+네이버페이 프리미엄패키지 소개서(2026년 4Q 기준)를 웹에서 그대로 보실 수 있습니다.
 
-[**전체 소개서 한 번에 보기 (슬라이드 모드 지원)**](https://zeungho.github.io/gitbook/slides/full.html?v=2)
+{% embed url="https://zeungho.github.io/gitbook/slides/full.html" %}
 
-## 01. 서비스 소개
+**이용 방법**
 
-{% embed url="https://zeungho.github.io/gitbook/slides/ch01-service.html?v=2" %}
-
-## 02. 특장점
-
-{% embed url="https://zeungho.github.io/gitbook/slides/ch02-features.html?v=2" %}
-
-## 03. 패키지 상세
-
-{% embed url="https://zeungho.github.io/gitbook/slides/ch03-package.html?v=2" %}
-
-## 04. 성공 사례
-
-{% embed url="https://zeungho.github.io/gitbook/slides/ch04-cases.html?v=2" %}
-
-## 05. 집행 가이드
-
-{% embed url="https://zeungho.github.io/gitbook/slides/ch05-guide.html?v=2" %}
+- **스크롤로 보기**: 하단 바의 `스크롤로 보기` 클릭 — 슬라이드가 위→아래로 이어져 스크롤로 훑어볼 수 있습니다
+- **발표 모드**: 키보드 `F` — 전체 화면 슬라이드 모드 (←/→ 로 넘기기)
+- 목차에서 원하는 챕터로 바로 이동할 수도 있습니다
