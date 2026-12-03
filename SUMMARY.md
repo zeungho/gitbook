@@ -4,6 +4,7 @@
 
 * [네이버페이 광고 소개](README.md)
 * [프리미엄패키지 광고란?](intro/premium-pakage/README.md)
+  * [소개서 (슬라이드)](intro/premium-pakage/deck.md)
   * [미디어믹스](intro/premium-pakage/media-plan.md)
   * [FAQ](intro/premium-pakage/faq.md)
 * [리워드 광고란?](intro/reward-ads/README.md)
